@@ -1,0 +1,8 @@
+streamlit
+langchain
+langchain-ollama
+yfinance
+pandas
+matplotlib
+plotly
+python-dotenv
